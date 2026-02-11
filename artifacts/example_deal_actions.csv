@@ -1,0 +1,51 @@
+deal_id,product_type,lead_source,region,sed_flag,win_probability,risk_bucket,risk_reason
+D04292,Core,Partner,APAC,1,0.3614071769033435,High Risk,Partner deal delayed beyond expected cycle
+D00072,Pro,Partner,North America,1,0.365878216229236,High Risk,Partner deal delayed beyond expected cycle; Complex product with execution delay
+D00229,Pro,Partner,North America,1,0.3671060231181226,High Risk,Partner deal delayed beyond expected cycle; Complex product with execution delay
+D03511,Pro,Partner,Europe,1,0.3680103339549107,High Risk,Partner deal delayed beyond expected cycle; Complex product with execution delay
+D04560,Enterprise,Partner,APAC,1,0.37038380902493345,High Risk,Partner deal delayed beyond expected cycle; Complex product with execution delay
+D04878,Pro,Partner,North America,1,0.3722863560477531,High Risk,Partner deal delayed beyond expected cycle; Complex product with execution delay
+D02932,Pro,Partner,India,1,0.3773827575701279,High Risk,Partner deal delayed beyond expected cycle; Complex product with execution delay
+D01654,Enterprise,Partner,APAC,1,0.37864521358087566,High Risk,Partner deal delayed beyond expected cycle; Complex product with execution delay
+D03296,Enterprise,Partner,APAC,1,0.37931614120993934,High Risk,Partner deal delayed beyond expected cycle; Complex product with execution delay
+D02037,Pro,Partner,APAC,1,0.3801239599671135,High Risk,Partner deal delayed beyond expected cycle; Complex product with execution delay
+D04778,Pro,Partner,APAC,1,0.3808214997889964,High Risk,Partner deal delayed beyond expected cycle; Complex product with execution delay
+D02445,Pro,Partner,India,1,0.3811088968025834,High Risk,Partner deal delayed beyond expected cycle; Complex product with execution delay
+D01399,Pro,Partner,India,1,0.3818375324495297,High Risk,Partner deal delayed beyond expected cycle; Complex product with execution delay
+D03000,Enterprise,Partner,APAC,1,0.38330478561049186,High Risk,Partner deal delayed beyond expected cycle; Complex product with execution delay
+D04906,Enterprise,Partner,APAC,1,0.384240837453092,High Risk,Partner deal delayed beyond expected cycle; Complex product with execution delay
+D01166,Pro,Partner,India,1,0.38585613045532796,High Risk,Partner deal delayed beyond expected cycle; Complex product with execution delay
+D04835,Pro,Partner,APAC,1,0.38586367557374907,High Risk,Partner deal delayed beyond expected cycle; Complex product with execution delay
+D00520,Enterprise,Partner,North America,1,0.3872618121799145,High Risk,Partner deal delayed beyond expected cycle; Complex product with execution delay
+D03360,Pro,Partner,India,1,0.38751236747084156,High Risk,Partner deal delayed beyond expected cycle; Complex product with execution delay
+D04652,Enterprise,Partner,APAC,1,0.3876323594456204,High Risk,Partner deal delayed beyond expected cycle; Complex product with execution delay
+D04382,Core,Partner,APAC,1,0.3876546886399369,High Risk,Partner deal delayed beyond expected cycle
+D00835,Core,Partner,Europe,1,0.38890288622627095,High Risk,Partner deal delayed beyond expected cycle
+D02963,Pro,Partner,North America,1,0.3890827354810891,High Risk,Partner deal delayed beyond expected cycle; Complex product with execution delay
+D00873,Enterprise,Partner,APAC,1,0.3894275327409447,High Risk,Partner deal delayed beyond expected cycle; Complex product with execution delay
+D04840,Pro,Partner,India,1,0.3900174391568664,High Risk,Partner deal delayed beyond expected cycle; Complex product with execution delay
+D01905,Core,Partner,North America,1,0.39040581732320956,High Risk,Partner deal delayed beyond expected cycle
+D01100,Pro,Partner,Europe,1,0.3904362530403154,High Risk,Partner deal delayed beyond expected cycle; Complex product with execution delay
+D03530,Enterprise,Partner,North America,1,0.39058823773771106,High Risk,Partner deal delayed beyond expected cycle; Complex product with execution delay
+D01121,Pro,Partner,India,1,0.3915794166785921,High Risk,Partner deal delayed beyond expected cycle; Complex product with execution delay
+D01963,Pro,Partner,APAC,1,0.39176800044722965,High Risk,Partner deal delayed beyond expected cycle; Complex product with execution delay
+D03037,Pro,Partner,India,1,0.3925241273099145,High Risk,Partner deal delayed beyond expected cycle; Complex product with execution delay
+D00457,Pro,Partner,APAC,1,0.3927723505342405,High Risk,Partner deal delayed beyond expected cycle; Complex product with execution delay
+D04719,Pro,Partner,North America,1,0.3930273725801726,High Risk,Partner deal delayed beyond expected cycle; Complex product with execution delay
+D04988,Core,Partner,North America,1,0.39333660144318267,High Risk,Partner deal delayed beyond expected cycle
+D02346,Pro,Partner,APAC,1,0.39350193809706296,High Risk,Partner deal delayed beyond expected cycle; Complex product with execution delay
+D03467,Enterprise,Partner,APAC,1,0.3944234992189948,High Risk,Partner deal delayed beyond expected cycle; Complex product with execution delay
+D00057,Core,Partner,India,1,0.3945005386168732,High Risk,Partner deal delayed beyond expected cycle
+D04879,Pro,Partner,APAC,1,0.39491359800933495,High Risk,Partner deal delayed beyond expected cycle; Complex product with execution delay
+D02173,Pro,Partner,North America,1,0.3954201518403189,High Risk,Partner deal delayed beyond expected cycle; Complex product with execution delay
+D03216,Pro,Partner,Europe,1,0.3955366090632212,High Risk,Partner deal delayed beyond expected cycle; Complex product with execution delay
+D03602,Enterprise,Partner,India,1,0.39581421475388545,High Risk,Partner deal delayed beyond expected cycle; Complex product with execution delay
+D04505,Core,Partner,India,1,0.3960712635367402,High Risk,Partner deal delayed beyond expected cycle
+D01487,Pro,Partner,APAC,1,0.3963917180382387,High Risk,Partner deal delayed beyond expected cycle; Complex product with execution delay
+D00627,Pro,Partner,India,1,0.396811185176391,High Risk,Partner deal delayed beyond expected cycle; Complex product with execution delay
+D00902,Enterprise,Partner,India,1,0.3968667812781781,High Risk,Partner deal delayed beyond expected cycle; Complex product with execution delay
+D03684,Pro,Partner,Europe,1,0.396972519201428,High Risk,Partner deal delayed beyond expected cycle; Complex product with execution delay
+D01502,Pro,Partner,India,1,0.39739341643822607,High Risk,Partner deal delayed beyond expected cycle; Complex product with execution delay
+D03448,Core,Partner,Europe,1,0.3975594427406199,High Risk,Partner deal delayed beyond expected cycle
+D00969,Enterprise,Partner,India,1,0.3977779023489987,High Risk,Partner deal delayed beyond expected cycle; Complex product with execution delay
+D04499,Pro,Partner,Europe,1,0.39787231095988396,High Risk,Partner deal delayed beyond expected cycle; Complex product with execution delay

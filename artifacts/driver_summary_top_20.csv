@@ -1,0 +1,21 @@
+feature,coefficient,direction
+num__rep_historical_win_rate,1.522,Increases win probability
+cat__deal_created_month_2023-12,0.224,Increases win probability
+cat__sed_x_lead_source_Inbound_SED_1,0.083,Increases win probability
+cat__deal_created_month_2023-07,0.078,Increases win probability
+cat__deal_created_month_2023-04,0.053,Increases win probability
+cat__sed_x_lead_source_Referral_SED_1,0.047,Increases win probability
+cat__deal_created_month_2023-08,0.043,Increases win probability
+cat__industry_FinTech,0.042,Increases win probability
+cat__deal_created_month_2023-11,0.04,Increases win probability
+num__log_deal_amount,0.022,Increases win probability
+cat__region_North America,-0.093,Decreases win probability
+cat__product_type_Pro,-0.102,Decreases win probability
+cat__deal_created_month_2023-01,-0.108,Decreases win probability
+cat__deal_created_month_2023-06,-0.109,Decreases win probability
+cat__sed_x_lead_source_Referral_SED_0,-0.111,Decreases win probability
+cat__industry_EdTech,-0.112,Decreases win probability
+cat__deal_created_month_2023-03,-0.147,Decreases win probability
+cat__lead_source_Partner,-0.148,Decreases win probability
+cat__sed_x_lead_source_Partner_SED_1,-0.169,Decreases win probability
+cat__deal_created_month_2023-05,-0.184,Decreases win probability
